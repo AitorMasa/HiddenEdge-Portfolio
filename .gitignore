@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+pytest-cache-files-*/
+
+# Private/raw market material
+data/
+dataset_*/
+charts+trades_real/
+trades/
+perfect_entryes/
+labels+info/
+R_results_2024/
+
+# Generated artifacts and serialized models
+artifacts/rebuilt/
+artifacts/feedback/
+artifacts/inference/
+artifacts/ml/
+artifacts/models/**/*.joblib
+artifacts/**/*.parquet
+artifacts/**/*.png
+
+# Runtime output
+pipeline_errors.log
+*.log
